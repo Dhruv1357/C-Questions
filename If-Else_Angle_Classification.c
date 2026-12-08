@@ -50,7 +50,8 @@ int angle(unsigned int x)
     
     return 0;
 }
-int main() {
+int main() 
+{
     int x;
     scanf("%d",&x);
     angle(x);
