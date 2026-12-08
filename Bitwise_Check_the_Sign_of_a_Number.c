@@ -12,9 +12,9 @@ int main() {
     scanf("%lld",&n);
     
     if((n&(1<<31))==0)
-        printf("Positive");
+       printf("Positive");
     else
-        printf("Negative");
+       printf("Negative");
 
     return 0;
 }
