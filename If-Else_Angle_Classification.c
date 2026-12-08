@@ -50,6 +50,7 @@ int angle(unsigned int x)
     
     return 0;
 }
+
 int main() 
 {
     int x;
