@@ -6,7 +6,8 @@ Summary - Checking if the given number is even or odd
 
 #include <stdio.h>
 
-int main() {
+int main() 
+{
     int N;
     scanf("%d",&N);
     if((N&1)==1){
