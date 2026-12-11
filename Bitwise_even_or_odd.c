@@ -12,7 +12,8 @@ int main() {
     if((N&1)==1){
         printf("Odd");
     }
-    else{
+    else
+{
         printf("Even");
     }
     
