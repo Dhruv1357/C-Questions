@@ -6,7 +6,8 @@ Summary - Checking the sign of a given number using bitwise operations.
 
 #include <stdio.h>
 
-int main() {
+int main() 
+{
     
     long long n;
     scanf("%lld",&n);
