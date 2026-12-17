@@ -14,6 +14,7 @@ int main()
     
     if((n&(1<<31))==0)
       printf("Positive");
+
     else
       printf("Negative");
 
