@@ -18,6 +18,7 @@ int main() {
         printf("int: %d to %d\n",INT_MIN,INT_MAX);
 
         printf("long: %ld to %ld\n",LONG_MIN,LONG_MAX);
+
         printf("long long: %lld to %lld\n",LLONG_MIN,LLONG_MAX);
         printf("unsigned short: 0 to %hu\n",USHRT_MAX);
         printf("unsigned int: 0 to %u\n",UINT_MAX);
