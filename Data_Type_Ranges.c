@@ -14,6 +14,7 @@ Summary - Printing the range of all data types
 int main() {
     
         printf("short: %hd to %hd\n",SHRT_MIN,SHRT_MAX);
+
         printf("int: %d to %d\n",INT_MIN,INT_MAX);
 
         printf("long: %ld to %ld\n",LONG_MIN,LONG_MAX);
