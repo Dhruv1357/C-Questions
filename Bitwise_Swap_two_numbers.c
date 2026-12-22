@@ -6,7 +6,8 @@ Summary - Swapping two numbers using bitwise operations
 
 #include <stdio.h>
 
-int main() {
+int main() 
+{
     int a,b;
     scanf("%d\n%d",&a,&b);
 
